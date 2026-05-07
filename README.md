@@ -2,19 +2,19 @@
 
 ![Dashboard](screenshots/dashboard.png)
 
-A local platform for deep audio analysis. Upload a meeting recording or any audio file and get back a full transcript with speaker attribution, sentiment scores per utterance, a meeting summary, action items, and a topic breakdown — all powered by Whisper and a local LLM via Ollama.
+A local platform for deep audio analysis. Upload a meeting recording or any audio file and get back a full transcript with speaker attribution, sentiment scores per utterance, a meeting summary, action items, and a topic breakdown - all powered by Whisper and a local LLM via Ollama.
 
 No audio leaves your machine.
 
 ## What it produces
 
 For each audio file you upload:
-- **Transcript** — word-accurate, time-stamped, speaker-labeled
-- **Speaker diarization** — identifies who spoke when (uses pyannote if you have an HF token, falls back to estimated alternating speakers)
-- **Sentiment analysis** — positive / neutral / negative score for each spoken segment
-- **Meeting summary** — concise paragraph written by the LLM
-- **Action items** — extracted list of tasks and owners
-- **Topics** — key themes discussed
+- **Transcript** - word-accurate, time-stamped, speaker-labeled
+- **Speaker diarization** - identifies who spoke when (uses pyannote if you have an HF token, falls back to estimated alternating speakers)
+- **Sentiment analysis** - positive / neutral / negative score for each spoken segment
+- **Meeting summary** - concise paragraph written by the LLM
+- **Action items** - extracted list of tasks and owners
+- **Topics** - key themes discussed
 
 ## Prerequisites
 
@@ -87,6 +87,6 @@ Edit `docker-compose.yml` to change:
 |----------|---------|-------------|
 | `OLLAMA_MODEL` | `llama3.2` | LLM used for summarization and analysis |
 | `WHISPER_MODEL` | `base` | Whisper model size (`tiny`, `base`, `small`, `medium`, `large`) |
-| `HF_TOKEN` | — | Hugging Face token for speaker diarization |
+| `HF_TOKEN` | - | Hugging Face token for speaker diarization |
 
 Larger Whisper models give better accuracy but are slower. `base` is a good starting point for most recordings.
